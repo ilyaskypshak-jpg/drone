@@ -1,0 +1,13 @@
+{
+	"FileVersion": 3,
+	"EngineAssociation": "",
+	"Category": "University",
+	"Description": "Dijkstra shortest-path visualization",
+	"Modules": [
+		{
+			"Name": "DijkstraPathfinding",
+			"Type": "Runtime",
+			"LoadingPhase": "Default"
+		}
+	]
+}
